@@ -4,9 +4,9 @@
 
 I'm the architect of this platform and the creator of the 100-lab course built around it at Bayt Al Hikmah, the company I co-founded. The pension fund is fictional, its alerts are practice alerts, and blocking is simulated.
 
-**[▶ Play the night shift in your browser](https://abdul4rehman215.github.io/3am/)** · **[Open the code](https://github.com/baytalhikmah2026/ai-soc-automation-labs)** · **[🎓 Build it yourself](https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/)**
+**[▶ Play the night shift in your browser](https://abdul4rehman215.tech/3am/)** · **[Open the code](https://github.com/baytalhikmah2026/ai-soc-automation-labs)** · **[🎓 Build it yourself](https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/)**
 
-[![Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts](assets/3am.png)](https://abdul4rehman215.github.io/3am/)
+[![Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts](assets/3am.png)](https://abdul4rehman215.tech/3am/)
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.14-3595F9) ![n8n](https://img.shields.io/badge/n8n-3.6-EA4B71) ![TheHive](https://img.shields.io/badge/TheHive-6-F3D02F) ![Cortex](https://img.shields.io/badge/Cortex-4.2-00A7A7) ![MISP](https://img.shields.io/badge/MISP-3.0-1F5F99) ![Ollama](https://img.shields.io/badge/Local_AI-Ollama-444444) ![OPA](https://img.shields.io/badge/Policy-OPA-7D9199)
 
@@ -14,7 +14,7 @@ I'm the architect of this platform and the creator of the 100-lab course built a
 
 | You have | Open this | You'll see |
 |---|---|---|
-| 1 minute | [3 a.m.](https://abdul4rehman215.github.io/3am/) | The night itself. Choose "I only have a minute" |
+| 1 minute | [3 a.m.](https://abdul4rehman215.tech/3am/) | The night itself. Choose "I only have a minute" |
 | 5 minutes | [The incident report](https://github.com/baytalhikmah2026/ai-soc-automation-labs/blob/main/reports/11-last-night.md) | What happened, what speaks for an attack and what speaks against it |
 | 15 minutes | [The platform on one page](https://github.com/baytalhikmah2026/ai-soc-automation-labs/blob/main/docs/review-board.md) | The design, six ways it could be attacked, and the weak spots I know about |
 
@@ -91,4 +91,4 @@ Around the rooms are 100 labs. You start with an empty folder, build the real pl
 
 ## 👤 About me
 
-I'm Abdul Rehman, the architect of this platform and its course, and a SOC analyst in Jubail, Saudi Arabia, looking for on-site work in Saudi Arabia or the UAE. Want to talk about a design choice here? [Message me on LinkedIn](https://www.linkedin.com/in/abdul4rehman215) or see [more of my work](https://github.com/abdul4rehman215).
+I'm Abdul Rehman, the architect of this platform and its course, and a SOC analyst in Jubail, Saudi Arabia, looking for on-site work in Saudi Arabia or the UAE. Want to talk about a design choice here? [Message me on LinkedIn](https://www.linkedin.com/in/abdul4rehman215) or see [more of my work](https://abdul4rehman215.tech/soc/).
