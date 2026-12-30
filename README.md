@@ -6,7 +6,7 @@ I'm the architect of this platform and the creator of the 100-lab course built a
 
 **[▶ Play the night shift in your browser](https://abdul4rehman215.tech/3am/)** · **[Open the code](https://github.com/baytalhikmah2026/ai-soc-automation-labs)** · **[🎓 Build it yourself](https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/)**
 
-[![Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts](assets/3am.png)](https://abdul4rehman215.tech/3am/)
+[![Can you find the break-in? A 3D board of one night, from 22:00 to 06:00, where every ball is one alert](assets/night-shift.png)](https://abdul4rehman215.tech/3am/)
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-4.14-3595F9) ![n8n](https://img.shields.io/badge/n8n-3.6-EA4B71) ![TheHive](https://img.shields.io/badge/TheHive-6-F3D02F) ![Cortex](https://img.shields.io/badge/Cortex-4.2-00A7A7) ![MISP](https://img.shields.io/badge/MISP-3.0-1F5F99) ![Ollama](https://img.shields.io/badge/Local_AI-Ollama-444444) ![OPA](https://img.shields.io/badge/Policy-OPA-7D9199)
 
